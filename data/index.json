@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "revision": "e01a0129ae2ab37c",
+  "speciesListHref": "especies.txt",
+  "datasets": [
+    {
+      "label": "Espécies, atributos e entradas do Comparador",
+      "page": "https://sigmacalculadora.pages.dev/catalogo",
+      "href": "catalogo.json"
+    },
+    {
+      "label": "Golpes da Pokédex e vínculos por espécie",
+      "page": "https://sigmacalculadora.pages.dev/golpes",
+      "href": "golpes.json"
+    },
+    {
+      "label": "Ranking calculado e parâmetros da Tier List",
+      "page": "https://sigmacalculadora.pages.dev/tier-list",
+      "href": "tier-list.json"
+    },
+    {
+      "label": "Fórmulas, implementação e exemplos da calculadora",
+      "page": "https://sigmacalculadora.pages.dev/",
+      "href": "calculos.json"
+    },
+    {
+      "label": "Catálogo, golpes, Tier List e cálculos em um só arquivo",
+      "page": "https://sigmacalculadora.pages.dev/",
+      "href": "auditoria.json"
+    }
+  ]
+}
